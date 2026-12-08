@@ -1,37 +1,21 @@
-# Hey, I'm Jonathan 👋
+# Chulo.
 
-Lead Solutions Engineer at [Shopify](https://www.shopify.com) 🛍️ · Based in Barcelona 🇪🇸 · Originally from Montreal 🇨🇦
+*A personal magazine by Jonathan Chu Lo, based in Madrid.*
 
-**[chulo.me](https://chulo.me)**
+[Read the magazine at chulo.me →](https://chulo.me/)
 
----
+## On the cover · The supplier next door
 
-## About me
+Imagine looking for a coffee supplier in Montréal and missing a roaster a few streets away. That’s the problem that drew me to Wuwana. We interviewed local merchants and built a searchable directory to help entrepreneurs find the suppliers around them.
 
-I help enterprise merchants across Spain and Portugal navigate platform architecture and API integrations, turning complex technical possibilities into real business outcomes. Think of me as the bridge between "what's technically possible" and "what actually ships." 🚀
+[Read the Wuwana story](https://chulo.me/#story) · [Explore the prototype](https://github.com/wuwanahq/wuwana2)
 
-I grew up in a Chinese household 🥢, studied Business in Montreal, and now call Barcelona home. I'm passionate about product design, co-founded a startup to help entrepreneurs find local suppliers, and I'm always tinkering, whether it's learning Mandarin, building side projects, or finding the best cafés in town ☕.
+## A note from Madrid
 
-## Career 💼
+I got into commerce from the merchant’s side. Before joining Shopify, I helped launch Doggy Bathroom on Kickstarter and worked on getting the product into customers’ hands. Today I’m a Lead Solutions Engineer at Shopify, helping enterprise brands across Spain and Portugal decide how their storefronts, platforms, and APIs fit together.
 
-**Shopify** _(Sep 2021 – Present)_
-- 🟢 Lead Solutions Engineer, Iberia Market _(Oct 2025 – Present)_
-- Sr Solutions Engineer _(Apr 2025 – Oct 2025)_
-- Solutions Engineer _(Oct 2023 – Mar 2025)_
-- Key Accounts Support Specialist _(Sep 2021 – Sep 2023)_
+I grew up in Montréal and studied marketing and finance at Concordia. Madrid is home now. If you have a side project to share or a café here I should try, I’d love to hear about it. [Find me on LinkedIn →](https://www.linkedin.com/in/jonathanchulo)
 
-**Wuwana** · Founder & Web Designer _(Aug 2020 – Jan 2021)_ 🌱
-Passion project to help aspiring entrepreneurs find local suppliers. UX research, product scoping, remote team coordination.
+## Behind the pages
 
-**Doggy Bathroom** · Operations Manager _(Jan 2019 – Jul 2020)_ 🐾
-Launched a Kickstarter that hit CAD $20K+ monthly revenue. Owned product launches and logistics partnerships.
-
-## Education 🎓
-
-- 🎨 **Juno College** — UX Design Bootcamp (2022)
-- 🏛️ **Universidad de Deusto** — Accelerated MBA, full scholarship via the Wuwana project (2020–2021)
-- 📚 **Concordia University** — BComm, Marketing & Finance, Cum Laude (2016–2019)
-
-## Let's connect 🤝
-
-[LinkedIn →](https://www.linkedin.com/in/jonathanchulo)
+The magazine is plain HTML and CSS, published through GitHub Pages. Open `index.html` in a browser to read it locally. The [homepage copy](index.html) and [stylesheet](style.css) are the two places to start editing. The [projects folder](projects/) holds earlier experiments, including raycasting and autocomplete.
